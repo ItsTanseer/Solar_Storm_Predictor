@@ -9,6 +9,3 @@ AuroraAlert is a real-time solar flare prediction system that monitors solar act
 - Interactive dashboard with visualizations of solar conditions
 - Automated alerts for high-risk periods
 
-## Installation
-
-1. Clone the repository:
